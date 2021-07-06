@@ -1,8 +1,21 @@
-**Abstract**
+# Project Proposal
+
+### Prepared by
+
+Md Abu Sayed Fahim (1812534642)
+
+Sifatulla (1813317642)
+
+Rifah Shanjida( 1812285642)
+
+S.M. Rezwanul Haque (1813333642)
+
+
+## Abstract
 
 The main objective of the project is to create an online book store that allows users to search and purchase a book online based on title, author and subject. Using this Website the users can buy and get their desired books without going out to a book store. This project is a source of motivations. Interest to develop a good user friendly website with many online transactions using a database. To increase our knowledge horizon in technologies like HTML, JavaScript, MySQL, CSS, PHP. To gain good experience in Database before joining in a full time job. To gain expertise using Data Grid, Data Set, Data Table, Data Adapter and Data Readers.
 
-**Introduction**
+## Introduction
 
 Online Book store is an online web application where the customer
 can purchase books online. Through a web browser the customers can search for a
@@ -12,7 +25,7 @@ customers can set up an account very quickly. They should give the details of th
 name, contact number and shipping address. The books are divided into many
 categories based on subject Like Software, Database, English, Architecture etc.
 
-**Project Overview:**
+## Project Overview
 
 **Background:**
 
@@ -247,7 +260,7 @@ If he wants to delete a book he can click the delete button to remove it from th
 
 * Output: The Administrator’s account session comes to an end and he should login again if he wants to enter into the website. 
 
-**Environment:**
+## Environment
 
 * The Online Book store will be developed in Visual Studio 2005 environment. 
 * C# will be used as the programming language.
