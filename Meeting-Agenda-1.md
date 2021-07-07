@@ -1,6 +1,6 @@
 ***
 
-**Date/Location:** 03-07-2021 at 22.00 , Google meet
+**Date/Location:** 03-July-2021 at 22.00 , Google meet
 
 ## Information Updates/Reminders
 
