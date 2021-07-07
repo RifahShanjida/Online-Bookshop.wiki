@@ -1,6 +1,6 @@
 ***
 
-**Date:** 4th July, 2021 at 10.00PM
+**Date:** 3rd July, 2021 at 10.00PM
 
 **Location:** Google meet
 
