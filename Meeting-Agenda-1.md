@@ -1,8 +1,6 @@
 ***
 
-**Date:** 3rd July, 2021 at 10.00PM
-
-**Location:** Google meet
+**Date/Location:** 03-07-2021 at 22.00 , Google meet
 
 ## Information Updates/Reminders
 
