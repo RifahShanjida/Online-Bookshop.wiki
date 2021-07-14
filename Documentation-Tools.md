@@ -4,4 +4,4 @@
 
 **Database:** MySQL
 
-**Tools:** xampp
+**Tools:** xampp(Localhost)
