@@ -176,7 +176,7 @@ Operating environment for the Online Book Shop is as listed below:
 * As a User I wanna create a brand system so that buyer can choice specific brand items
 * As a User I wanna see item details so that I can justify item quality
 * As a User I wanna see items order details so that I can check all selected items correct or not
-* As a User I wanna to review and rating my orders so that others buyer can justify items quality
+* As a User I wanna review and rating my orders so that others buyer can justify items quality
 
 **3.2 Non Functional Requirements**
 
