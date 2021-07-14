@@ -1,1 +1,0 @@
-![System Diagram](System Diagram.JPG)
