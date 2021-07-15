@@ -8,20 +8,17 @@
 
 ## Decisions
 
-* We will create Github repository.
-* We will create Slack & Trello board.
-* We will make project proposal & SRS
+* HTML, CSS, JavaScript, PHP these Programming Language are selected for the project.
+
+* Bootstrap is selected as a FrameWork.
 
 ## Actions
 
-* Create Github repository.
-* Create Slack
-* Create Trello
-* Make Project Propopsal & SRS
+* Research about at least two coding standards.
+
+* came up with at least one Documentation Tool (two if possible).
 
 | Action | Allocated team member(s) |	deadline    |
 |---|---|---| 
-|  Create Github repository|	Momo	|  07/07/2021
-|  Slack |	Sifat	|  07/07/2021
-|Mahim| Trello | 07/07/2021
-| Fahim| Proposal & SRS | 07/07/2021
+|  Research Coding Standards |	Fahim, Momo	|  07/07/2021
+| Documentation Tool |	Mahim, Sifat	|  07/07/2021
