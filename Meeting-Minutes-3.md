@@ -10,7 +10,7 @@
 
 ## Decisions
 
-* The upcoming weeks, we are going to work on building the web site.
+* Decision about the Unit Testing Tool that the team will be using the project.
 
 ## Actions
 
