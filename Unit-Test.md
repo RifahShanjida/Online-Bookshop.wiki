@@ -27,7 +27,4 @@ The unittest module provides a rich set of tools for constructing and running te
 
 Here is a short script to test three-string methods:
 
-![](https://user-images.githubusercontent.com/86910379/126937126-c2848e3f-78e6-4f37-8a76-dda3aa4669d8.png)
-
-
 
